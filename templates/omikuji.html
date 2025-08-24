@@ -3,9 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Omikuji</title>
 </head>
 <body>
     <P>今日の運勢は．．．{{ result }}</P>
+
+    {% if result == "大吉！！" %}
+        <p>やったね！</p>
+    {% elif result == "吉" %}
+        <p>まあまあ</p>
+    {% elif result == "凶" %}
+        <p>ざんねん！</p>
+    {% endif %}
 </body>
 </html>
